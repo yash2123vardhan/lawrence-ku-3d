@@ -1226,8 +1226,7 @@ West 7th Street|r:-1255 949 -247 1
 West 9th Street|S:-1240 500 -238 -1 -26 12 -25 25 -13 9
 Westwood Road|r:-1337 -525 -44 -4 -34 -17
 Westwood Road|r:-1517 -605 10 -2 76 0 10 3 5 7 1 6 0 45 -93 -52`;
-const SH = `Waxman Candles|493|1069
-Local|508|1055
+const SH = `Local|508|1055
 Globe Indian Food|507|1043
 Dempsey's|398|1026
 Silver Lake Bank|508|1010
@@ -1357,7 +1356,6 @@ The Granada|547|196
 Hookah Lounge|506|195
 Aimee's Coffeehouse|507|188
 Pyramid Pizza|506|171
-Maceli's|612|171
 Rex's Stadium Barbershop|507|155
 Papa Keno's Pizzeria|507|148
 Sylas and Maddy's|507|71
