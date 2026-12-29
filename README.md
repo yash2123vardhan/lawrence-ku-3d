@@ -10,7 +10,8 @@ It is one web page, `index.html`, with no server. It needs an internet connectio
 
 - **From map and survey data:** about 6,000 building outlines, streets, footpaths, parking lots, business names and ground heights.
 - **From plans and photos:** Costco, and David Booth Kansas Memorial Stadium, which is drawn finished, as in the architect's picture.
-- **Estimated:** most building heights and wall details, about 1,460 houses, most trees, cars and people.
+- **From October 2025 imagery:** outlines of about 1,900 buildings west of Iowa Street.
+- **Estimated:** most building heights and wall details, about 330 houses along 6th Street and south Iowa Street, most trees, cars and people.
 
 ## Code
 
@@ -27,6 +28,7 @@ To rebuild `index.html`, run `bash src/build.sh`.
 ## Credits
 
 - Map data: © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright)
+- Building outlines west of Iowa Street: FEMA and Oak Ridge National Laboratory, [USA Structures](https://gis-fema.hub.arcgis.com/pages/usa-structures)
 - Ground heights: U.S. Geological Survey 3D Elevation Program
 - 3D library: [three.js](https://threejs.org), MIT license
 

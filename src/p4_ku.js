@@ -50,6 +50,7 @@ const WB = [], LIST = [...parse(B1), ...parse(B4), ...parse(B5), ...parse(B6)], 
   else if (q.name == 'Lied Center of Kansas') { b = foot(q.P, { m: 'stone', h: 11, t: LIME }); b.box('stone', 4, 2, 30, 24, 10, 24, { t: LIME }); }
   else if (q.k == 'u') b = foot(q.P, { m: 'limeW', h: 8, t: LIME });
   else if (q.k == 'd') b = foot(q.P, { m: q.lv ? 'dormW' : 'brickW', h: q.lv ? q.lv * 3 + 1 : 9.4, roof: q.lv ? 'flat' : 'gable', t: q.lv ? col('#d3a488') : pick([col('#cf9778'), col('#e6cda2')]), rt: pick(HRF), sl: .42 });
+  else if (q.k == 'k' && isW(cx, cn)) b = q.name == 'First Baptist Church' ? foot(q.P, { m: 'brickT', h: 5, t: col('#c79a80'), trim: 1 }) : foot(q.P, { m: 'brickW', h: /New Hope|Free State/.test(q.name) ? 3.6 : 4.2, floor: 3.4, roof: /Story|West Side/.test(q.name) ? 'hip' : 'gable', t: /New Hope|Free State/.test(q.name) ? col('#e4dfd4') : col('#b98a70'), rt: /Free State/.test(q.name) ? col('#7f8790') : col('#8a7470'), trim: 0, sl: .3 }); // low roofs, no towers, as in the aerial photo
   else if (q.k == 'k') { b = foot(q.P, { m: pick(['brickA', 'rubW']), h: 8, roof: 'gable', t: pick(BRK), rt: pick(HRF), sl: .6 }); steeple(b); }
   else if (q.k == 'a') b = foot(q.P, { m: 'dormW', h: (q.lv || (ar > 420 ? 3 : 2)) * 3 + .4, roof: q.lv > 4 ? 'flat' : 'hip', t: pick(BRK), rt: pick(HRF), trim: 0, sl: .28, rh: 5 });
   else if (q.k == 's') b = foot(q.P, { m: 'brickT', h: 8.4, t: pick(BRK) });
