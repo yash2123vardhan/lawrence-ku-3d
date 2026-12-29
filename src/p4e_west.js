@@ -2,7 +2,7 @@
 const air = (lat, lon, s) => { const X = (lon + 95.2420) * 86560, N = (lat - 38.9630) * 111010; return (a, c) => [X + (a - 700) * s, N - (c - 425) * s]; };
 const pxs = (w, L) => L.map(p => w(...p));
 const ASPH = col('#bdbdc0'), ASPD = col('#8b8c92'), CCR = col('#e2dbce'), BRKP = col('#c98f74'), REDK = col('#c4584a'), GRN2 = col('#7d9450');
-const pave = (w, L, m = 'walk', lift = .2, t = CCR, bits = 13) => { const P = pxs(w, L); drapeP(m, P, lift, t); if (bits) markP(P, bits, 0); return P; };
+const pave = (w, L, m = 'walk', lift = .2, t = CCR, bits = 13) => { const P = pxs(w, L); drapeP(m, P, lift, t); if (bits) markP(P, bits | (m == 'asph' ? 96 : 32), 0); return P; };
 // a straight paint line between two picture points
 const ln = (a, b, w = .1, t = WHT, lift = .3) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]); if (L < .3) return; drape('paint', (a[0] + b[0]) / 2, (a[1] + b[1]) / 2, L, w, Math.atan2(b[1] - a[1], b[0] - a[0]) * 57.29578, lift, t, 0, 5); };
 // a row of stalls from a to b (the kerb side), len deep towards the left of a->b; f = share with cars
