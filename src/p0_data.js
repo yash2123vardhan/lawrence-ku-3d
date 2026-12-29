@@ -1067,7 +1067,6 @@ New Hampshire Street|R:624 1099 6 -21 0 -991
 New Hampshire Street|r:631 -333 0 -203
 New Hampshire Street|r:631 -662 0 -587
 New Hampshire Street|r:655 -252 3 5 0 117 2 6
-North Powerhouse Road|r:531 1493 18 -8 21 0 13 2 17 -2
 Ohio Street|r1:123 87 -1 -623
 Ohio Street|r:111 -1035 1 -185 3 -10 0 -19
 Ohio Street|r:122 -536 1 -120
