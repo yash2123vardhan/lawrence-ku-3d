@@ -3,6 +3,7 @@ MI.grass2 = { bay: 3, floor: 3 };
 const FTP = [], STEP = MS_.steps.split(',').map(s => s.trim().split(/\s+/).map(Number)).filter(s => !inC(s));
 for (const l of FT_.split(',')) { const k = l[0], P = pts(k > '9' ? l.slice(1) : l); if (k == 'a') { const X = P.map(p => p[0]), N = P.map(p => p[1]), c = 2; for (let x = Math.min(...X); x < Math.max(...X); x += c) for (let n = Math.min(...N); n < Math.max(...N); n += c) if (inP(P, x + 1, n + 1) && region(x, n, 3)) { const f = (a, b) => [a, hAt(a, b) + .2, b]; quad('walk', f(x, n), f(x + c, n), f(x + c, n + c), f(x, n + c), [[x / 3, n / 3], [x / 3 + .67, n / 3], [x / 3 + .67, n / 3 + .67], [x / 3, n / 3 + .67]], WHITE, [0, 1, 0]); const o = oi(x + 1, n + 1); if (o >= 0) OCC[o] |= 12; } P.push(P[0]); } else if (k == 's') for (let i = 0; i < P.length - 1; i++) STEP.push([P[i][0], P[i][1], P[i + 1][0] - P[i][0], P[i + 1][1] - P[i][1]]); if (k != 's') path(P, k == 'a' ? 1.2 : 2.4); FTP.push(P); }
 for (const P of many(MS_.paths)) if (!inC(P[0])) { path(P, 2.4); FTP.push(P); }
+for (const P of FTPX) FTP.push(P);
 // ---------- one joined network of sidewalks and footpaths ----------
 { const street = (x, n) => { const k = oi(x, n); return k < 0 || (RC[k] > 0 && (OCC[k] & 16)) != 0; }, runs = [];
   // 1. each street side becomes runs that reach the kerb of the crossing street and carry on across driveways

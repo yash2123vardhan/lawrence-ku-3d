@@ -1,6 +1,6 @@
 # Real building outlines (FEMA USA Structures / ORNL, public domain, October 2025 imagery) -> rectangles in each building's own frame
 import json,math
-M=json.load(open('data/usa_structures_west.json'))
+M=json.load(open('data/usa_structures_west.json'))+json.load(open('data/usa_structures_sw.json'))
 def P(r):
     x,y=r[0]; o=[(x,y)]
     for d in r[1:]:
