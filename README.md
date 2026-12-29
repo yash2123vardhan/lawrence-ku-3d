@@ -9,7 +9,7 @@ It is one web page, `index.html`, with no server. It needs an internet connectio
 ## What is real and what is estimated
 
 - **From map and survey data:** about 6,000 building outlines, streets, footpaths, parking lots, business names and ground heights.
-- **From plans and photos:** Costco, and David Booth Kansas Memorial Stadium, which is drawn finished, as in the architect's picture.
+- **From plans and photos:** Costco, LMH Health West Campus, and David Booth Kansas Memorial Stadium, which is drawn finished, as in the architect's picture.
 - **From October 2025 imagery:** outlines of about 1,900 buildings west of Iowa Street.
 - **Estimated:** most building heights and wall details, about 330 houses along 6th Street and south Iowa Street, most trees, cars and people.
 

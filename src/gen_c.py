@@ -1,3 +1,4 @@
+LMHDEM='\nL -8020 1820 60 15 5\n955eleTdoaaebZbbX,955akjZZheceeaZYV,955cfpicggYaaVaWR,960avembjiRYXSSbO,966ZniodsdTWUSTWN' # heights around LMH Health West Campus
 import re
 D='data/c/'
 dem=[];
@@ -22,4 +23,4 @@ for l in open(D+'rel.txt').read().strip().split('\n'):
     for p,q in zip(P,P[1:]): s+=[q[0]-p[0],q[1]-p[1]]
     print(n or k,round(abs(A)))
     b.append(k+n+('*'+lv if lv else '')+':'+' '.join(map(str,s)))
-open('p0d_campus.js','w').write('// Ground heights in feet: U.S. Geological Survey 3D Elevation Program (public domain). Each grid: x of west edge, n of north edge, spacing, columns, rows; then one row per entry, first height followed by steps (a = 0).\nconst DEM = `'+'\n'.join(dem)+'`;\n// Buildings with courtyards, every campus footpath and every marked crossing. OpenStreetMap, ODbL.\nconst B6 = `'+'\n'.join(b)+'`;\nconst FT_ = `'+','.join(ft)+'`;\nconst XG = `'+x+'`;\n')
+open('p0d_campus.js','w').write('// Ground heights in feet: U.S. Geological Survey 3D Elevation Program (public domain). Each grid: x of west edge, n of north edge, spacing, columns, rows; then one row per entry, first height followed by steps (a = 0).\nconst DEM = `'+'\n'.join(dem)+LMHDEM+'`;\n// Buildings with courtyards, every campus footpath and every marked crossing. OpenStreetMap, ODbL.\nconst B6 = `'+'\n'.join(b)+'`;\nconst FT_ = `'+','.join(ft)+'`;\nconst XG = `'+x+'`;\n')
