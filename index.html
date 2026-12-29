@@ -36,6 +36,13 @@ h2{font:600 13px/1.2 Figtree,sans-serif;margin:4px 16px;color:#5a6680}
 <canvas id="c" tabindex="0" aria-label="3D model of Lawrence, Kansas and the University of Kansas"></canvas>
 <div id="labels"></div>
 <div id="load">Building Lawrence<span>Streets, stone and trees. This takes a few seconds.</span></div>
+<script>
+// Say what is wrong when the browser cannot draw 3D or a file does not load.
+(() => { const say = (t, d) => { const l = document.getElementById('load'); if (!l || l.dataset.x) return; l.dataset.x = 1; l.textContent = t; const s = document.createElement('span'); s.textContent = d; l.append(s); };
+  let ok = false; try { ok = !!document.createElement('canvas').getContext('webgl2'); } catch (e) {}
+  if (!ok) { say('This browser can\u2019t show 3D', 'Open this link in a current version of Chrome, Edge, Safari or Firefox, and turn on graphics acceleration in its settings.'); return; }
+  addEventListener('error', () => say('The model didn\u2019t load', 'Check your internet connection and reload the page. If that doesn\u2019t help, try another browser or device.'), true); })();
+</script>
 <div class="panel" id="top"><h1>Lawrence and KU</h1><p>Real streets and building outlines, at true scale.</p>
 <div class="row"><button id="home">Whole</button><button id="vku">Campus</button><button id="vdt">Downtown</button><button id="vwe">Costco</button></div>
 <details id="places"><summary>Go to a landmark</summary><h2>University of Kansas</h2><div class="list" id="lku"></div><h2>Downtown and neighborhoods</h2><div class="list" id="ldt"></div></details>
