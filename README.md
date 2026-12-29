@@ -10,7 +10,7 @@ It is one web page, `index.html`, with no server. It needs an internet connectio
 
 - **From map and survey data:** about 6,000 building outlines, streets, footpaths, parking lots, business names and ground heights.
 - **From aerial photos:** six playgrounds (First Baptist, Hillcrest, South Park, Clinton, Centennial and Ludlam).
-- **From plans and photos:** Costco, LMH Health West Campus, the Orchards Corners shops, TriCentury Bank, and David Booth Kansas Memorial Stadium, which is drawn finished, as in the architect's picture.
+- **From plans and photos:** Costco, LMH Health West Campus, Central Station, the Lied Center, the Dole Institute, Capitol Federal Hall, the KU Visitor Center, The Oread, Chi Omega, Immanuel Lutheran Church, the St. Lawrence center, the Meadowbrook apartments, the Orchards Corners shops, TriCentury Bank, and David Booth Kansas Memorial Stadium, which is drawn finished, as in the architect's picture.
 - **From October 2025 imagery:** outlines of about 1,900 buildings west of Iowa Street.
 - **Estimated:** most building heights and wall details, about 330 houses along 6th Street and south Iowa Street, most trees, cars and people.
 
