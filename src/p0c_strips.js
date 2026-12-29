@@ -744,10 +744,6 @@ Milan Laser Hair Removal|-5315|997
 Bank of America|-5325|997
 The Salon Lawrence|-5704|1152
 Tous les Jours|-5723|1146
-AT&T|-5668|1002
-Smoothie King|-5677|1002
-Sport Clips|-5695|1002
-West Lawrence Dentistry|-5706|1002
 Papa Murphy's|-5913|887
 Meritrust Credit Union|-5943|888
 Pawsitive Pets|-5928|887
