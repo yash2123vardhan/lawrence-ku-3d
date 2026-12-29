@@ -1301,11 +1301,8 @@ Lawrence Antique Mall|545|571
 Kizer-Cummings Jewelers|504|570
 Ad Astra Running|507|564
 Papa Keno's|504|556
-Fleet Feet|505|549
-Wonder Fair|507|541
 Fresh Cut Smoothies|546|541
 Amyx Barbershop|545|534
-Prairie Hills Art Gallery|505|532
 The Third Planet|545|515
 The Bourgeois Pig|574|515
 Great American Bank|646|518
