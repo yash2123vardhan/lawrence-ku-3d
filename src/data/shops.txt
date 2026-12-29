@@ -1,0 +1,147 @@
+Waxman Candles|493|1069
+Local|508|1055
+Globe Indian Food|507|1043
+Dempsey's|398|1026
+Silver Lake Bank|508|1010
+Chico's|508|1003
+Free State Brewing Co.|559|969
+Free State Studios|662|958
+Red Door Home Store|508|956
+La Prima Tazza|543|953
+Liberty Hall|543|941
+Liberty Hall Video|543|938
+Cold Stone Creamery|508|937
+Be Moved Studio|556|931
+Mass Street Plant Company|571|930
+The Java Break|604|899
+Hobbs|545|898
+Rudy's Pizzeria|545|890
+Bloom Bath and Body|543|886
+TEN Restaurant|504|886
+Lou & Co Hair Studio|545|876
+The Dusty Bookshelf|545|872
+Spectator's|546|863
+715 Restaurant|504|848
+Eccentricity Too|545|840
+Mass Street Fish House|504|839
+Local Burger|443|835
+Ladybird Diner|504|832
+Blade & Timber|548|817
+Goldmakers|504|817
+Nomad's|505|809
+MissFortune's Creation Station|544|803
+Breakout Lawrence|505|801
+Leroy's Tavern|614|801
+Lawrence Metaphysical|505|799
+Logie's on Mass|545|794
+Ruff House Paperie|505|793
+J. Lynn Bridal|505|786
+Salon Di Marco|505|779
+Cosmos Indian Store|544|771
+Dear Lizzie Boutique|504|764
+The Bottleneck|614|759
+Kieu's|545|756
+Wine Dive + Kitchen|504|752
+Fiesta Cancun|546|748
+L.e.s.s.|615|744
+Jefferson's|505|740
+Cindy's Simple Life|594|724
+Noodles & Company|504|728
+Merchants|549|728
+Tobacco Bazaar|592|723
+Red 5 Tattoo|599|723
+The Sandbar|606|696
+Henry's|587|696
+Richard's Music Co.|600|696
+The Eighth Street Tap Room|613|696
+The Basil Leaf Cafe|505|694
+The Burger Stand|503|685
+JB's Cali-Fusion|405|678
+Striped Cow|504|674
+The Raven Book Store|504|663
+Mr. Brew's Taphouse|615|655
+Zen Zero|504|655
+Game Nut|504|647
+Eagles' Rest|504|641
+Limestone Pizza|547|640
+Marks Jewelers|503|632
+Framewoods Gallery|503|624
+Pickleman's|544|624
+Global Cafe|545|615
+Love Garden Sounds|545|609
+Great Blue Heron|504|608
+KB & Co.|504|600
+Jock's Nitch|547|594
+Phoenix Gallery|505|593
+Brown's Shoe Fit Co.|505|585
+Lawrence Antique Mall|545|571
+Kizer-Cummings Jewelers|504|570
+Ad Astra Running|507|564
+Papa Keno's|504|556
+Fleet Feet|505|549
+Wonder Fair|507|541
+Fresh Cut Smoothies|546|541
+Amyx Barbershop|545|534
+Prairie Hills Art Gallery|505|532
+Terrebonne|505|525
+ACME|506|517
+The Third Planet|545|515
+The Bourgeois Pig|574|515
+Great American Bank|646|518
+Milton's|612|489
+Ramen Bowls|645|487
+U.S. Bank|545|479
+Weaver's|508|477
+Wheatfields Bakery|438|475
+Intrust Bank|395|470
+The Mad Greek|508|462
+Chipotle|508|448
+Saffees|508|441
+Envy|508|434
+FedEx Office|508|427
+Pepperjax Grill|505|417
+Gaia Sushi|545|417
+Earthbound|546|413
+The Roost|548|408
+Rally House|504|404
+Jimmy John's|548|403
+Larry's Barber Shop|547|396
+Sarah's Fabrics|508|389
+Verdant|508|380
+Brits|508|374
+Yarn Barn|545|368
+Au Marche|508|367
+Lucky Dog|508|362
+Minsky's Pizza|545|356
+Poke Loha|506|348
+The Toy Store|547|343
+Wild Man Vintage|505|340
+Molcajete's|504|332
+Red Lyon Tavern|545|322
+Replay Lounge|548|315
+Uplift Coffee|507|312
+India Palace|608|279
+Raman Bowls|593|279
+Encore Cafe|504|255
+Fatshack|546|252
+Pita Pit|507|240
+Urban Outfitters|505|231
+Espurresso Cat Cafe|546|226
+Lucia|547|218
+Crandon & Crandon|505|210
+Wild Pho|545|206
+Aladdin Cafe|507|201
+The Granada|547|196
+Hookah Lounge|506|195
+Aimee's Coffeehouse|507|188
+Pyramid Pizza|506|171
+Maceli's|612|171
+Rex's Stadium Barbershop|507|155
+Papa Keno's Pizzeria|507|148
+Sylas and Maddy's|507|71
+Mass Street Soda|507|63
+Brothers Bar & Grill|506|51
+The Hawk|146|-522
+Jayhawk Cafe|152|-506
+The Wagon Wheel|82|-552
+Bullwinkle's|242|-520

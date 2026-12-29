@@ -1,0 +1,187 @@
+Alabama Street|r:-378 147 0 344 -3 22 0 43 0 656
+Alabama Street|r:-381 1337 0 149
+Alabama Street|r:-398 -984 0 -255
+Alumni Place Drive|r1:-18 -602 0 -49 3 -8 7 -4
+Alumni Place Drive|r:-7 -536 0 -21 -11 -45
+Arkansas Street|r:-687 1129 0 -202 6 -21 -2 -393 3 -22 2 -186 3 -8
+Arkansas Street|r:-689 1493 0 -156
+Avalon Road|r:-1015 706 -103 -175 -3 -9 -1 -21
+Avalon Road|r:-1162 501 -47 -300 -3 -15 -13 -34 0 -134
+Barker Avenue|R2:794 -1038 1 -200
+Barker Avenue|R2:794 -967 -2 329 4 16 6 14 18 24 9 20
+Barker Avenue|R:794 -967 0 -71
+Broadview Drive|r:-1147 705 -62 -113 -16 -25 -6 -3 -39 0
+Burdick Drive|r2:-1096 -660 0 -131
+Cambridge Road|r:-1087 18 -186 0
+Canterbury Lane|r:-799 709 0 -45 -4 -9 -8 -4 -37 -7
+Colonial Court|r:-823 120 -13 -30 0 -28 2 -23
+Colorado Street|r:-1197 1339 1 -210
+Connecticut Street|R2:829 -564 3 36 -1 616
+Connecticut Street|R:831 88 -1 829
+Connecticut Street|r:829 -564 2 -10 1 -80
+Connecticut Street|r:830 917 0 120
+Court Street|r:64 -855 0 -89
+Crescent Road|r1:-790 -438 -5 -12 -12 -7 5 -3 11 0 19 10
+Crescent Road|r1:-861 -460 10 4 -9 2 -20 -1 -7 3 -5 7
+Crescent Road|r1:-915 -440 4 -5 34 -20
+Crescent Road|r:-807 -457 -44 1
+Crescent Road|r:-915 -440 -17 8 -20 6 -48 10 -37 2 -59 -5 -16 -6 -14 -9 -58 -69 -10 -9 -20 -9 -46 -1
+Dudley Court|r:-1170 663 -11 5 -7 1 -79 0
+East 10th Street|r:526 295 375 0
+East 11th Street|S:527 87 374 1
+East 12th Street|r:660 -124 241 1
+East 13th Street|r:527 -333 374 0
+East 14th Street|r:528 -535 382 1
+East 15th Place|r:865 -848 14 7 35 0
+East 15th Street|S:527 -662 372 -1
+East 16th Street|r:527 -863 266 -1
+East 17th Street|r:527 -1037 267 -1
+East 17th Terrace|r:631 -1145 105 1 59 -2
+East 6th Street|R:526 1115 41 3
+East 6th Street|R:567 1118 26 -1 27 -13 -2 7 -11 9 -20 6 -66 1
+East 7th Street|R3:526 917 104 -1
+East 7th Street|R3:730 917 100 0
+East 7th Street|R4:630 916 100 1
+East 7th Street|r3:830 917 71 1
+East 8th Street|r:526 710 375 0
+East 9th Street|R:527 502 304 0
+East 9th Street|r:831 502 70 1
+East North Park Street|r:527 8 20 -1 8 -4 62 0
+East South Park Street|r:527 -254 120 -1 8 3
+Edgehill Road|r1:16 -1016 60 14 16 11 6 8 8 15 2 10 0 74 -2 12 -2 5 -9 7 -8 3 -23 2 -26 0 -22 -6
+Emery Road|r:-795 502 0 -68 -3 -16 -6 -18 -17 -17 -39 -19 -10 -9 -12 -15 -14 -35 -3 -5 -23 -10 -7 -6 -7 -7 -9 -17 -55 -247 1 -29 2 -26 -1 -16 -7 -19 -18 -22 -5 -12 -15 -85 -1 -62
+Fambrough Drive|R2:-252 104 19 -10 14 -3
+Fambrough Drive|R3:-219 91 39 1
+Fambrough Drive|R3:-325 144 19 -5 22 -11 13 -8 19 -16
+Fambrough Drive|R:-582 123 26 18 17 4 187 1 27 -2
+Florida Street|r:-890 1489 1 -457 1 -26 -1 -59
+Forrest Avenue|r:794 -967 117 0
+Gower Place|r:223 -722 -101 0 -6 0 -11 -6 -31 -2 -8 2 -8 4 -10 3 -17 -3
+Grandview Terrace|r:-1241 1433 -13 -4 -15 -1
+Hanover Place|r:528 -610 -99 1 -7 3 -15 17 -9 4 -11 0 -22 -3 -42 0
+High Drive|r:-1086 24 -3 -29 1 -15 8 -27 10 -16 9 -11 9 -8 29 -17
+Hillcrest Road|r:-1133 -442 -27 19 -11 3 -22 3 -16 -5 -8 0 -13 4 -10 8 -4 6 -18 32 -10 14
+Hillcrest Road|r:-1193 -417 11 11 7 13
+Illinois Street|r:-281 1128 1 -88 0 -525 2 -24 1 -347 -7 -16
+Illinois Street|r:-281 1492 0 -219
+Illinois Street|r:-295 -857 0 -386
+Indiana Street|r:-80 1477 2 -1598
+Indiana Street|r:-88 -1238 0 379
+Irving Hill Road|r:-876 -777 -178 -13 -154 -4 -33 -10 -24 -15
+Jayhawk Boulevard|r1:-150 -576 -7 -1 -7 -6 -3 -5 7 -1 4 3 5 4 1 6
+Jayhawk Boulevard|r1:-769 -449 31 -4 -24 25
+Jayhawk Boulevard|J:-167 -588 -23 -15 -24 -12 -44 -12 -39 -2 -26 3 -22 5 -32 9 -41 16 -320 143
+Jayhawk Boulevard|J:-75 -333 -36 -187 -4 -11 -15 -24 -20 -21
+Kentucky Street|S:327 -1242 -3 19 0 182 -3 1946 2 180
+Kentucky Street|S:323 1085 0 42
+Lilac Lane|r1:-104 -739 2 -5 7 -4 7 3 2 5 -2 7 -4 6 -9 -5 -3 -7
+Lilac Lane|r1:-141 -735 -14 18 -8 -1 -4 -4 -1 -8 11 -11 8 -1 8 7
+Lilac Lane|r:-103 -735 -38 0
+Lilac Lane|r:-142 -569 32 -31 16 -22 2 -8 0 -97
+Louisiana Street|r:16 -861 0 -155
+Louisiana Street|r:25 -536 0 616 2 8
+Louisiana Street|r:16 -1111 0 -143
+Louisiana Street|r:16 -1016 0 -95
+Louisiana Street|r:24 1410 -3 -72 2 -479 -2 -564
+Lynch Court|r:-882 946 -2 -57 -5 -6 -42 -23
+Maine Street|R:-485 1487 2 -374 -1 -190 3 -12 1 -50 -2 -370 1 -345
+Massachusetts Street|R1:512 1113 7 -11 3 -14 4 -5 4 5 -2 22 -17 40 -4 17
+Massachusetts Street|M:526 1083 1 -996
+Massachusetts Street|S:527 87 0 -387 0 -80 1 -101 0 -158 -1 -23 1 -592
+Massachusetts Street|T1:500 1131 8 42
+Massachusetts Street|T1b:508 1173 52 318
+Memorial Drive|r:-210 -498 -14 -17 -25 -23 -30 -19 -18 -2 -21 8 -65 40 -10 8 -11 13 -9 17 -5 16 -3 27 -1 45 -2 9 -8 12 -14 7 -10 0 -11 -4 -20 -18 -60 -43 -8 -6 -18 -7 -25 -7 -57 -8 -17 1 -9 2 -14 5 -13 9 -18 21 -8 13 -22 69 -4 3 -30 0
+Michigan Street|R:-789 1490 0 -361
+Michigan Street|r:-742 917 -1 -496
+Michigan Street|r:-789 1129 1 -211
+Minnesota Street|r:-990 1477 0 -58
+Minnesota Street|r:-991 1337 -3 -67 0 -141
+Mississippi Street|r1:-239 -560 6 2 3 6 0 6 -6 -3 -4 -5 1 -6
+Mississippi Street|r:-191 -984 0 -254
+Mississippi Street|r:-230 -546 14 27 23 67 9 35 4 45 -2 258 2 95 0 1498
+Mississippi Street|r:-334 -623 5 20 4 4 7 2 32 2 18 6 19 15 10 14
+Missouri Street|r:-588 1475 0 -138
+Missouri Street|r:-589 1128 1 -206 6 -10 0 -51 0 -738
+Naismith Drive|S:-792 -1248 1 340 -4 27 -4 9 -8 6 0 -10 4 -16 1 -9 -1 -352
+Naismith Drive|S:-876 -659 0 -118 4 -16 8 -17 12 -16 31 -24 14 -16
+Naismith Drive|r1:-867 -455 -7 -4 -3 -6 -2 -15 3 -5 7 17 8 8
+Naismith Drive|r:-876 -485 0 -174
+Naismith Drive|r:-892 -258 0 -187
+New Hampshire Street|R:624 1099 6 -21 0 -991
+New Hampshire Street|r:631 -333 0 -203
+New Hampshire Street|r:631 -662 0 -587
+New Hampshire Street|r:655 -252 3 5 0 117 2 6
+North Powerhouse Road|r:531 1493 18 -8 21 0 13 2 17 -2
+Ohio Street|r1:123 87 -1 -623
+Ohio Street|r:111 -1035 1 -185 3 -10 0 -19
+Ohio Street|r:122 -536 1 -120
+Ohio Street|r:122 1436 1 -1349
+Oread Avenue|r:-43 -123 0 -40 -2 -14 -30 -156
+Ousdahl Road|r:-1186 -976 -66 -1
+Oxford Road|r:-1075 -56 -196 1
+Poplar Lane|r1:-337 -577 30 -19
+Poplar Lane|r1:-601 -514 17 37 12 15 9 6 14 5 20 -2 105 -51 8 -11 4 -19 3 -7 6 -4 52 -24 14 -8 5 -8 3 -18
+Rhode Island Street|r:731 710 -1 207
+Rhode Island Street|r:722 -662 0 -376
+Rhode Island Street|r:730 1028 0 -111
+Rhode Island Street|r:731 710 0 -1246
+Sigma Nu Place|r:-957 209 -10 2 -5 4 -40 54 -8 7 -12 5 -39 7
+South Powerhouse Road|r:567 1185 -64 17 -17 17 -43 7 -50 16 -31 15 -44 24 -10 0 -9 -8 -2 -5 -1 -15 5 -21 12 -36 40 -64
+Spencer Drive|r:-1174 -258 -1 -135 15 -30
+Stratford Road|r:-788 -159 -462 1
+Strong Avenue|r:-1080 -258 0 -65 4 -12 8 -8 6 -3 8 -1 51 0 13 -4 6 -5 5 -5 1 -7 1 -53
+Sunflower Road|r:-191 -857 -28 52 -18 23 -15 14 -57 46 -28 25 -3 8 -3 16 9 50
+Sunflower Road|r:-88 -993 -14 20 -79 100 -10 16
+Sunnyside Avenue|r:16 -861 -95 0 -17 3 -47 -1 -48 2 -302 2 -277 0 -20 -3 -17 -8
+Tennessee Street|S:222 1128 1 -2370
+Tennessee Street|r:218 1330 4 -11 0 -191
+University Drive|r:-789 -258 -461 -1
+Vermont Street|R:424 1116 -1 -12 0 -1017
+Vermont Street|T1:442 1186 -5 -23 -10 -33 -3 -14
+Vermont Street|T1b:538 1479 -25 -73 -71 -220
+Vermont Street|r1:397 -334 0 421
+Vermont Street|r:423 -334 1 -200
+Vermont Street|r:424 -667 0 -575
+West 10th Street|r:526 295 -896 -1 -297 1 -8 2
+West 11th Street|R:-582 123 -109 -70 -13 -4 -65 -1 -15 -4
+West 11th Street|R:222 87 -183 0 -50 6 -169 -1
+West 11th Street|S:527 87 -305 0
+West 12th Street|r1:-78 -121 -7 5 -63 -1 -3 -1 -2 -4 2 -3 5 -1 62 0 6 5
+West 12th Street|r:397 -123 -366 -1 -90 1 -19 2
+West 13th Street|r:527 -333 -602 0
+West 14th Street|r:528 -535 -213 1 -81 -1 -23 -1 -310 0 -16 5
+West 15th Street|R:-1250 -660 283 2 91 -1
+West 15th Street|r1:-8 -663 64 -1
+West 15th Street|r:527 -667 -204 0
+West 15th Street|r:56 -664 57 -1 8 4 2 5
+West 16th Street|r:424 -852 -201 0
+West 16th Street|r:527 -863 -103 -1
+West 17th Street|r:16 -1111 -467 -4
+West 17th Street|r:527 -1037 -198 -1 -120 4 -193 -1
+West 18th Street|r:16 -1224 207 -4
+West 18th Street|r:424 -1234 -201 1
+West 5th Street|r:218 1330 -9 6 -8 2 -1241 -1 -111 2 -108 0
+West 6th Street|R1:466 1115 14 -3 46 3
+West 6th Street|T1:383 1131 -53 2 -7 -6 7 -5 48 -3
+West 6th Street|T1:466 1115 21 3 8 5 5 8 -34 -1
+West 6th Street|T1:378 1119 88 -4
+West 6th Street|T1:466 1130 -39 0 -44 1
+West 6th Street|T5:-1250 1129 563 0 204 -3 102 2 704 -1
+West 6th Terrace|r:-1001 1004 -92 4
+West 7th Street|R:526 917 -305 0
+West 7th Street|r:221 917 -994 0 -35 3 -34 11 -23 10 -36 8 -345 0
+West 8th Street|r:526 710 -1325 -1
+West 8th Terrace|r:-961 605 -50 0 -14 2 -15 5 -23 13
+West 9th Street|S:527 502 -1036 0 -286 0
+West 9th Street|S:-1250 500 455 2
+West Campus Road|R:-789 -402 2 438 3 8
+West Campus Road|r1:-772 -421 -17 19 0 -28
+West Hills Parkway|r:-860 -159 -14 13 -13 21 -4 22 -1 35 2 45 12 25 -6 -3 -14 0 -6 3 -18 16 -10 5 -17 3 -21 0 -10 3 -8 5 -6 8
+West Hills Parkway|r:-887 -125 -7 -19 -13 -15
+West Hills Parkway|r:-904 2 14 -25
+West Hills Parkway|r:-970 26 -21 -13 -9 -9
+West Hills Terrace|r:-784 44 -24 1 -26 -6 -19 -10 -7 -6 -7 -6 -11 -15
+West North Park Street|r1:527 8 -130 0
+West South Park Street|r:527 -254 -130 1
+Wisconsin Street|r:-1096 1488 3 -240 0 -298
+Chi Omega Circle|r1:-790 -438 2 -5 7 -6 9 -1 4 1 7 7 1 10 -5 7 -3 3 -8 2 -11 -6 -3 -8 0 -4

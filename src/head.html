@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lawrence and KU in 3D</title>
+<meta name="claude:search" content="An interactive 3D diorama of downtown Lawrence, Kansas and the University of Kansas campus. Turn, zoom and walk through a cut-out block of the city with modelled landmarks, streets, trees, people and cars, and switch between day, sunset, glowing evening and snow. Also a city model, campus map or 3D map.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600&family=Rokkitt:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--blue:#0a3b8c;--ink:#14213a;--paper:#fffdf7;--red:#c8102e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;height:100dvh;overflow:hidden;background:linear-gradient(#5f97e6,#a9c9f4);color:var(--ink);font:500 15px/1.45 Figtree,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0}
+button,summary{font:600 14px/1.2 Figtree,system-ui,sans-serif;color:inherit;cursor:pointer}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.panel{position:fixed;background:var(--paper);border-radius:12px;box-shadow:0 6px 24px rgba(10,25,60,.22)}
+#top{left:16px;top:16px;width:264px;max-height:calc(100dvh - 32px);display:flex;flex-direction:column;overflow:hidden}
+h1{font:700 32px/1 Rokkitt,Georgia,serif;margin:0;padding:16px 16px 4px;color:var(--blue)}
+#top p{margin:0;padding:0 16px 10px;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}.row button,.bar button,.bar a{flex:1 0 auto;min-height:44px;border:0;border-radius:8px;background:#e7ecf6;padding:0 11px;white-space:nowrap}.bar a{display:grid;place-items:center;font:600 14px/1.2 Figtree,sans-serif;color:inherit;text-decoration:none}
+.row button:hover,.bar button:hover,.bar a:hover{background:#d5dff1}[aria-pressed=true]{background:var(--blue)!important;color:#fff}
+details{border-top:1px solid #dfe3ea;overflow:auto}summary{padding:14px 16px;min-height:44px}
+h2{font:600 13px/1.2 Figtree,sans-serif;margin:4px 16px;color:#5a6680}
+.list{display:flex;flex-direction:column;padding:0 8px 10px}.list button{text-align:left;border:0;background:none;padding:11px 8px;border-radius:6px;min-height:40px}.list button:hover{background:#e7ecf6}
+.bar{right:16px;top:16px;display:flex;gap:6px;padding:6px}
+#info{left:50%;bottom:22px;transform:translateX(-50%);width:min(520px,calc(100% - 32px));padding:14px 52px 16px 18px}#info h3{font:700 23px/1.1 Rokkitt,Georgia,serif;margin:0 0 4px;color:var(--blue)}#info p{margin:0}
+#close{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;background:none;font-size:20px}
+#hint{position:fixed;right:18px;bottom:14px;font-size:13px;color:#fff;text-shadow:0 1px 3px #0a1a3c,0 0 8px #0a1a3c;max-width:300px;text-align:right;pointer-events:none}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.lb{position:absolute;left:0;top:0;pointer-events:auto;border:0;border-radius:6px;padding:5px 9px;font-size:13px;white-space:nowrap;background:var(--blue);color:#fff;box-shadow:0 2px 8px rgba(10,25,60,.3)}.lb::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:14px;background:inherit}.lb.hm{background:#f2b51d;color:#14213a;font-weight:700;font-size:14px;z-index:2}.row .hb,.row .hb:hover{background:#f2b51d;color:#14213a}.lb.dt{background:#8f2a1e}.lb.sh{background:#fffdf7;color:#14213a;font-size:13px;padding:3px 7px}
+#pad{position:fixed;right:18px;bottom:70px;display:flex;flex-direction:column;gap:8px}#pad button{width:76px;height:54px;border:0;border-radius:10px;background:var(--paper)}
+#load{position:fixed;inset:0;display:grid;place-content:center;text-align:center;color:#fff;font:700 34px/1.1 Rokkitt,Georgia,serif;pointer-events:none}#load span{font:500 16px Figtree,sans-serif;margin-top:8px}
+[hidden]{display:none!important}
+@media(max-width:719px){#top{width:auto;right:12px;left:12px;top:12px;max-height:62dvh}h1{font-size:26px;padding:12px 14px 2px}#top p{display:none}.row{padding:6px 10px 10px}summary{padding:10px 14px}.bar{top:auto;bottom:12px;right:12px;left:12px;overflow-x:auto}#hint{display:none}#info{bottom:82px}#pad{bottom:84px}.bar button,.bar a{flex:none}}@media(min-width:720px) and (max-width:1010px){.bar{left:296px;flex-wrap:wrap}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<canvas id="c" tabindex="0" aria-label="3D model of Lawrence, Kansas and the University of Kansas"></canvas>
+<div id="labels"></div>
+<div id="load">Building Lawrence<span>Streets, stone and trees. This takes a few seconds.</span></div>
+<div class="panel" id="top"><h1>Lawrence and KU</h1><p>Real streets and building outlines, at true scale.</p>
+<div class="row"><button id="home">Whole</button><button id="vku">Campus</button><button id="vdt">Downtown</button><button id="vwe">Costco</button></div>
+<details id="places"><summary>Go to a landmark</summary><h2>University of Kansas</h2><div class="list" id="lku"></div><h2>Downtown and neighborhoods</h2><div class="list" id="ldt"></div></details>
+<details><summary>What is accurate here</summary><p><b>From the map:</b> about 6,000 building outlines, streets, drives, more than 700 campus footpaths, crossings, stairs, parking lots, the river, Potter Lake, fountains, 300 mapped trees and over 300 business names.</p><p><b>From survey data:</b> ground heights everywhere, every 20 m on campus and about every 60 m elsewhere.</p><p><b>From plans and photos:</b> Costco’s store, parking rows and gas station. David Booth Kansas Memorial Stadium is shown finished, as in the architect’s picture. In late 2026 its east upper deck, the apartments and the hotel are not built yet.</p><p><b>From published records:</b> sizes and materials of the main landmarks.</p><p><b>Placeholders:</b> about 1,460 houses west of Iowa Street and along 6th Street. The map has those streets but not every house, so their exact position and shape are guesses.</p><p><b>Estimated:</b> most building heights, wall and roof details, other trees, cars and people.</p><p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL. Ground heights: U.S. Geological Survey 3D Elevation Program.</p></details></div>
+<div class="panel bar"><button id="day" aria-pressed="true">Day</button><button id="sunset" aria-pressed="false">Sunset</button><button id="night" aria-pressed="false">Glow</button><button id="snow" aria-pressed="false">Snow</button><button id="walk" aria-pressed="false">Walk</button><button id="lab" aria-pressed="true">Labels</button><button id="north">Map view</button><a id="earth" href="https://earth.google.com/web/@38.963,-95.242,265a,2300d,35y,0h,45t,0r" target="_blank" rel="noopener">Google Earth</a></div>
+<div class="panel" id="info" hidden><h3 id="iname"></h3><p id="ifact"></p><button id="close" aria-label="Close">×</button></div>
+<div id="pad" hidden><button id="pf">Forward</button><button id="pb">Back</button></div>
+<div id="hint">Drag to turn, right-drag or two fingers to move, scroll or pinch to zoom.</div>
+<script type="module">

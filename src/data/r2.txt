@@ -1,0 +1,86 @@
+Alabama Street|r:-398 -1253 0 -179
+Arkansas Street|r:-694 -1291 -1 -143
+Barker Avenue|R:791 -1449 6 -21 0 -60
+Barker Avenue|R:797 -1405 -2 171
+Barker Avenue|R:805 -1431 -4 21 -4 5 -1 -15 -4 -10
+Bluffs Drive|r:-1318 1129 0 57 -3 9 -9 7 -9 3 -50 -2 -15 -6 -23 -23 -12 -8 -12 -2 -40 2 -56 24
+Broadview Drive|r:-1206 564 -123 -1
+California Street|r:-1299 1471 2 -245
+Cambridge Road|r:-1268 18 -29 0
+Countryside Lane|r:-1298 1460 -26 13
+Crescent Road|r:-1337 -522 80 0
+Dudley Court|r:-1267 669 -60 0
+East 10th Street|r:901 295 378 0
+East 11th Street|S:901 88 385 0
+East 12th Street|r:901 -123 385 0
+East 13th Street|r:901 -333 385 -1
+East 14th Street|r:903 -534 279 0 104 -3
+East 15th Place|r:903 -841 81 0
+East 15th Street|S:899 -663 387 -2
+East 18th Street|r:631 -1256 165 0
+East 19th Street|S:1286 -1445 -401 6 -40 -3 -27 3 -11 6
+East 19th Street|S:527 -1435 241 -2 21 -9
+East 7th Street|r:901 918 76 -1 50 -41
+East 8th Street|r:901 710 385 0
+East 9th Street|r:901 503 329 -1
+Ellis Drive|r:-1417 -1443 12 15 4 112 2 24 6 27 16 41 12 18 18 21
+Engel Road|r:-1335 -259 -2 -403
+Engel Road|r:-1427 -663 3 -34 13 -74 -3 -20 -6 -9 -7 -4 -58 -16 -28 -15 -17 -14 -14 -19 -16 -36 -3 -33 4 -28 11 -24 23 -34 3 -7 0 -17
+Forrest Avenue|r:905 -967 80 0
+Forrest Avenue|r:985 -926 296 -1
+Harvard Road|r:-1306 146 -250 -2
+Highland Drive|r:-1417 715 -18 -5 -19 -11 -20 -20 -12 -23 -6 -27 0 -100 -4 -9 -8 -9
+Highland Drive|r:-1483 501 -2 -567
+Hillcrest Road|r:-1230 -398 -36 33 -13 13 -19 9 -38 3
+Hilltop Drive|r:-1379 499 -1 -345 -25 -215
+Illinois Street|r:-295 -1244 1 -188
+Indiana Street|r:-88 -1430 0 197
+Irving Hill Road|r:-1265 -819 -51 -52 -15 -20 -22 -36 -17 -41 -12 -47 -29 -1 -15 -6 -25 -26 -9 -5 -21 -5 -14 2 -37 12 -23 4
+Johnson Avenue|r:796 -1340 300 -2
+Kentucky Street|S:325 -1500 2 267
+Learnard Avenue|r:983 -663 5 -845
+Learnard Court|r:986 -1033 46 0
+Louisiana Street|r:16 -1224 0 -276
+Maine Street|r:-496 -1292 -3 -6 0 -135
+Massachusetts Street|S:528 -1249 -1 -251
+Mississippi Street|r:-191 -1238 0 -193
+Missouri Street|r:-596 -1291 0 -143
+Naismith Drive|R:-792 -1500 1 252
+New Hampshire Street|r:631 -1249 0 -251
+New York Street|r:932 1007 0 -1670
+New Jersey Street|r:1031 868 1 -1531
+Pennsylvania Street|r:1133 710 0 -1374
+Pennsylvania Street|r:1094 -881 1 -45
+Pennsylvania Street|r:1113 -926 1 -137 -2 -81
+Delaware Street|r:1231 712 -1 -1247
+Delaware Street|r:1239 -588 -9 -25 -1 -51
+Delaware Street|r:1210 -782 5 -22 1 -271 -4 -26
+Delaware Street|r:1169 -1500 2 57 2 28 11 26 0 52 3 14 11 17 13 12 18 4
+Garfield Street|r:1230 -437 55 1
+North 4th Street|r:937 1364 -6 14 1 95
+North 5th Street|r:1132 1345 0 128
+Ohio Street|r:115 -1242 1 -258
+Ousdahl Road|r:-1167 -1235 -4 -19 -7 -43 -8 -7 -6 -12 -3 -32 -5 -8 1 -46 -8 -25
+Ousdahl Road|r:-1252 -977 -13 -7 -13 -13 -3 -9 -2 -21 1 -15 4 -16 7 -18 10 -16
+Oxford Road|r:-1270 -55 -135 -6 -9 -5 -150 0
+Raintree Place|r:-1524 -366 4 -2 70 -1 7 4 2 3 1 103
+Stratford Road|r:-1250 -158 -306 0
+Sunset Drive|r:-1302 500 -1 -158 3 -63 -12 -117 1 -7 12 -24 -1 -106 12 -22 -1 -161
+Sunset Drive|r:-1330 499 1 64 3 33 -1 95 -9 10 -49 16 -11 99
+Sunset Terrace|r:-1417 715 32 2
+Tennessee Street|S:223 -1242 0 -258
+University Drive|r:-1250 -259 -306 0
+Vermont Street|r:424 -1242 0 -258
+Villo Woods Court|r:1183 -1395 18 -4 16 0 8 2 12 11
+Walnut Street|r:937 1364 12 -7 18 -3 142 -9 170 0
+West 15th Street|R:-1250 -660 -4 -2 -221 -3 -79 -9
+West 18th Street|r:-1245 -1254 -23 15 -41 19 -32 22 -28 23 -17 19 -14 21 -11 36 -4 44 2 58
+West 18th Street|r:-538 -1290 -265 -2 -71 8 -101 0 -55 -9 -111 3 -23 -2 -11 -3
+West 18th Street|r:16 -1285 -503 -5 -9 -2
+West 19th Street|S:527 -1435 -497 6 -677 -6 -68 2 -840 -10
+West 5th Street|r:-1250 1339 -126 3 -7 4 -5 8 -10 37 -8 7 -12 2 -56 -13 -13 -6 -14 -15 -12 -19
+West 6th Street|T:-1562 1105 81 14 134 9 104 1
+West 7th Street|r:-1255 949 -247 1
+West 9th Street|S:-1240 500 -238 -1 -26 12 -25 25 -13 9
+Westwood Road|r:-1337 -525 -44 -4 -34 -17
+Westwood Road|r:-1517 -605 10 -2 76 0 10 3 5 7 1 6 0 45 -93 -52
