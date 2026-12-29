@@ -1232,12 +1232,8 @@ Globe Indian Food|507|1043
 Dempsey's|398|1026
 Silver Lake Bank|508|1010
 Chico's|508|1003
-Free State Brewing Co.|559|969
 Free State Studios|662|958
 Red Door Home Store|508|956
-La Prima Tazza|543|953
-Liberty Hall|543|941
-Liberty Hall Video|543|938
 Cold Stone Creamery|508|937
 Be Moved Studio|556|931
 Mass Street Plant Company|571|930
@@ -1245,7 +1241,7 @@ The Java Break|604|899
 Hobbs|545|898
 Rudy's Pizzeria|545|890
 Bloom Bath and Body|543|886
-TEN Restaurant|504|886
+Eldridge House Grille|504|886
 Lou & Co Hair Studio|545|876
 The Dusty Bookshelf|545|872
 Spectator's|546|863
@@ -1311,8 +1307,6 @@ Wonder Fair|507|541
 Fresh Cut Smoothies|546|541
 Amyx Barbershop|545|534
 Prairie Hills Art Gallery|505|532
-Terrebonne|505|525
-ACME|506|517
 The Third Planet|545|515
 The Bourgeois Pig|574|515
 Great American Bank|646|518
