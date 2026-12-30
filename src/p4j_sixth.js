@@ -1,5 +1,4 @@
 // ---------- helpers: light brick, painted lettering, a building from its outline ----------
-MI.buff = MI.brick; MAT.buff = MAT.brick.clone(); MAT.buff.color.setRGB(1.75, 1.72, 1.6); // light yellow brick
 const ringB = (P, y, h, m, t, o = {}) => { const c = [P.reduce((a, p) => a + p[0], 0) / P.length, P.reduce((a, p) => a + p[1], 0) / P.length], b = new B(c[0], c[1], 0, y), Q0 = P.map(p => [p[0] - c[0], p[1] - c[1]]), Q = THREE.ShapeUtils.area(Q0.map(p => new THREE.Vector2(...p))) < 0 ? Q0.reverse() : Q0, lo = lowOf(b, Q); b.prism(m, Q, lo, h, { t }); b.top('roof', Q, h - .35, { t: o.rt || col('#ecebe6') }); if (o.cap) b.prism('trim', offs(Q, .2), h - .3, h + .1, { t: o.cap }); markP(P, 14); b.E = Q.map((p, i) => edgeB(b, p, Q[(i + 1) % Q.length])); b.lo = lo; return b; };
 // ---------- 6th and Wakarusa: Spin! Pizza and Tous les Jours, CVS, Club Car Wash, the bus stop ----------
 { const DK = col('#22252a'), TAN = col('#d9c8a8'), BRN = col('#8a5c48'), CRM = col('#efe6d4'), RED = col('#c0282d'), top = P => Math.max(...P.map(p => hAt(...p))) + .15;
